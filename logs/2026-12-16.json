@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-16",
+  "pune_weather": {
+    "city": "Pune",
+    "temp": 25.2,
+    "humidity": 59,
+    "description": "\u2014",
+    "lat": 18.51957,
+    "lon": 73.85535,
+    "provider": "open-meteo"
+  }
+}
